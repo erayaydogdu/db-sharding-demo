@@ -1,0 +1,19 @@
+{
+  "Sharding": {
+    "DataShards": [
+      "Host=localhost;Port=5433;Database=shard_1;Username=admin;Password=password",
+      "Host=localhost;Port=5434;Database=shard_2;Username=admin;Password=password",
+      "Host=localhost;Port=5435;Database=shard_3;Username=admin;Password=password"
+    ],
+    "TotalDataShards": 3
+  },
+  "ConnectionStrings": {
+    "Metadata": "Host=localhost;Port=5432;Database=shard_meta;Username=admin;Password=password"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  }
+}

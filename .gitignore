@@ -1,0 +1,47 @@
+# Build and publish directories
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# .NET Core
+.vs/
+.vscode/
+*.user
+*.suo
+
+# NuGet packages
+packages/
+*.nupkg
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Angular
+dist/
+.angular/
+
+# Docker
+*.log
+
+# IDE settings
+*.launch.json
+*.task.json
+
+# Secrets
+appsettings.*.json
+*.secrets
+.env
